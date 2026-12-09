@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEBF2"/>
+      <stop offset="55%" stop-color="#E8DCF8"/>
+      <stop offset="100%" stop-color="#F9C5D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <circle cx="300" cy="245" r="96" fill="#FFFFFF" opacity="0.28"/>
+  <path d="M300 150 L318 215 L385 233 L318 251 L300 316 L282 251 L215 233 L282 215 Z" fill="#FFF9E6"/>
+  <path d="M185 170 L193 194 L217 202 L193 210 L185 234 L177 210 L153 202 L177 194 Z" fill="#FFF9E6" opacity="0.85"/>
+  <path d="M425 275 L433 297 L455 305 L433 313 L425 335 L417 313 L395 305 L417 297 Z" fill="#FFF9E6" opacity="0.85"/>
+  <rect x="65" y="515" width="470" height="128" rx="24" fill="#FFFDF9" fill-opacity="0.78"/>
+  <text x="300" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5E3547">Forever Us</text>
+  <text x="300" y="604" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7A5164">Soft skies &amp; sweet memories</text>
+  <text x="300" y="630" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#A67A8E">Drop your photo in frontend/public/photos/</text>
+</svg>

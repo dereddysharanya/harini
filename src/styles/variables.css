@@ -1,0 +1,36 @@
+:root {
+  /* Dreamy pastel storybook palette */
+  --bg-cream: #fffdf9;
+  --bg-blush: #fff1f5;
+  --bg-pink-soft: #fde4ee;
+  --bg-lavender: #f2eafb;
+  --bg-paper: #fffaf4;
+
+  --surface-card: rgba(255, 255, 255, 0.88);
+  --surface-glass: rgba(255, 253, 249, 0.78);
+
+  --ink-primary: #3b222e;
+  --ink-secondary: #6f4e5d;
+  --ink-muted: #9b7788;
+
+  --rose-primary: #c94a6d;
+  --rose-deep: #9e2d4e;
+  --rose-light: #f49bb4;
+  --lavender-accent: #b89ae0;
+  --gold-soft: #e2b878;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Dancing Script', cursive;
+  --font-handwritten: 'Caveat', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Shadows & Radii */
+  --shadow-soft: 0 18px 45px rgba(155, 76, 107, 0.12);
+  --shadow-card: 0 12px 30px rgba(130, 62, 92, 0.14);
+  --shadow-glow: 0 0 40px rgba(244, 155, 180, 0.35);
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+}

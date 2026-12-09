@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3EA"/>
+      <stop offset="55%" stop-color="#F9D6E2"/>
+      <stop offset="100%" stop-color="#EADDF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <ellipse cx="300" cy="390" rx="135" ry="22" fill="#E8B8CA" opacity="0.45"/>
+  <rect x="230" y="235" width="140" height="145" rx="26" fill="#FFFDF9" stroke="#DF9BB3" stroke-width="4"/>
+  <path d="M370 263 C412 263 412 330 370 330" fill="none" stroke="#DF9BB3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M300 287 C292 273 272 277 272 295 C272 313 300 329 300 329 C300 329 328 313 328 295 C328 277 308 273 300 287 Z" fill="#E57B97"/>
+  <rect x="65" y="515" width="470" height="128" rx="24" fill="#FFFDF9" fill-opacity="0.78"/>
+  <text x="300" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5E3547">Chapter 01</text>
+  <text x="300" y="604" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7A5164">Little coffee dates together</text>
+  <text x="300" y="630" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#A67A8E">Drop your photo in frontend/public/photos/</text>
+</svg>

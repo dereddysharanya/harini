@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4F8"/>
+      <stop offset="55%" stop-color="#F8D5E3"/>
+      <stop offset="100%" stop-color="#FFF4F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <path d="M210 260 Q210 205 268 205 Q292 170 342 182 Q395 190 398 248 Q425 260 418 295 Q410 322 375 322 L235 322 Q195 320 210 260 Z" fill="#FFFDF9" opacity="0.92"/>
+  <g stroke="#E58FA9" stroke-width="4" stroke-linecap="round" opacity="0.75">
+    <line x1="245" y1="345" x2="235" y2="375"/>
+    <line x1="290" y1="352" x2="280" y2="382"/>
+    <line x1="335" y1="345" x2="325" y2="375"/>
+    <line x1="375" y1="355" x2="365" y2="385"/>
+  </g>
+  <rect x="65" y="515" width="470" height="128" rx="24" fill="#FFFDF9" fill-opacity="0.78"/>
+  <text x="300" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5E3547">Chapter 04</text>
+  <text x="300" y="604" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7A5164">Cozy rainy day playlists</text>
+  <text x="300" y="630" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#A67A8E">Drop your photo in frontend/public/photos/</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4E8FA"/>
+      <stop offset="55%" stop-color="#FCDCE8"/>
+      <stop offset="100%" stop-color="#FFF5F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <path d="M240 250 C222 218 175 224 175 265 C175 305 240 345 240 345 C240 345 305 305 305 265 C305 224 258 218 240 250 Z" fill="#F28BA8" opacity="0.88"/>
+  <path d="M370 215 C356 190 320 194 320 226 C320 258 370 288 370 288 C370 288 420 258 420 226 C420 194 384 190 370 215 Z" fill="#C79EE6" opacity="0.82"/>
+  <path d="M315 320 C306 304 282 307 282 328 C282 349 315 368 315 368 C315 368 348 349 348 328 C348 307 324 304 315 320 Z" fill="#FFFDF9" opacity="0.9"/>
+  <rect x="65" y="515" width="470" height="128" rx="24" fill="#FFFDF9" fill-opacity="0.78"/>
+  <text x="300" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5E3547">Pure Joy</text>
+  <text x="300" y="604" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7A5164">Unfiltered laughter together</text>
+  <text x="300" y="630" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#A67A8E">Drop your photo in frontend/public/photos/</text>
+</svg>

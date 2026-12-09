@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1E6"/>
+      <stop offset="55%" stop-color="#FADADD"/>
+      <stop offset="100%" stop-color="#F3D5E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <ellipse cx="300" cy="385" rx="135" ry="22" fill="#E8B8CA" opacity="0.45"/>
+  <rect x="230" y="230" width="140" height="145" rx="26" fill="#FFFDF9" stroke="#DF9BB3" stroke-width="4"/>
+  <path d="M370 258 C412 258 412 325 370 325" fill="none" stroke="#DF9BB3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M265 190 Q255 160 275 135 M305 182 Q295 150 315 125 M340 192 Q330 162 350 138" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <path d="M300 282 C292 268 272 272 272 290 C272 308 300 324 300 324 C300 324 328 308 328 290 C328 272 308 268 300 282 Z" fill="#E57B97"/>
+  <rect x="65" y="515" width="470" height="128" rx="24" fill="#FFFDF9" fill-opacity="0.78"/>
+  <text x="300" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5E3547">Coffee &amp; Talks</text>
+  <text x="300" y="604" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7A5164">Our favorite little moments</text>
+  <text x="300" y="630" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#A67A8E">Drop your photo in frontend/public/photos/</text>
+</svg>

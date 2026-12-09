@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE6DA"/>
+      <stop offset="55%" stop-color="#F7C1D4"/>
+      <stop offset="100%" stop-color="#E5CFF2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <circle cx="300" cy="245" r="82" fill="#FFF6D6" opacity="0.92"/>
+  <path d="M0 390 Q150 340 300 375 T600 360 L600 540 L0 540 Z" fill="#F2A7C3" opacity="0.45"/>
+  <path d="M0 430 Q180 390 360 420 T600 405 L600 540 L0 540 Z" fill="#D98FB0" opacity="0.4"/>
+  <rect x="65" y="515" width="470" height="128" rx="24" fill="#FFFDF9" fill-opacity="0.78"/>
+  <text x="300" y="566" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5E3547">Chapter 03</text>
+  <text x="300" y="604" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7A5164">Chasing pastel sunsets</text>
+  <text x="300" y="630" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#A67A8E">Drop your photo in frontend/public/photos/</text>
+</svg>
